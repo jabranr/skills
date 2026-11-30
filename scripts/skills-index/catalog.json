@@ -806,6 +806,18 @@
           "plugin": "searchfit-seo"
         }
       ]
+    },
+    {
+      "title": "Unsorted (move into a group and rewrite `when`)",
+      "skills": [
+        {
+          "name": "remotion-elements",
+          "when": "Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`.",
+          "repo": "remotion-dev/claude-code-plugin",
+          "path": "skills/remotion-elements",
+          "plugin": "remotion"
+        }
+      ]
     }
   ]
 }
