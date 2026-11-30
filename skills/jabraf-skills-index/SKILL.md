@@ -228,6 +228,10 @@ Format: `name`: when to use it. `target`
 - `content-translation` (plugin `searchfit-seo`): translate and localise content for international SEO. `https://github.com/searchfit/searchfit-seo/tree/main/skills/content-translation`
 - `ai-visibility` (plugin `searchfit-seo`): how a brand shows up in ChatGPT, Claude, Gemini and Perplexity answers. `https://github.com/searchfit/searchfit-seo/tree/main/skills/ai-visibility`
 
+### Unsorted (move into a group and rewrite `when`)
+
+- `remotion-elements` (plugin `remotion`): Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. `https://github.com/remotion-dev/claude-code-plugin/tree/main/skills/remotion-elements`
+
 ### Plugin parts only Claude Code can load
 
 These plugins also ship agents, commands, hooks or MCP servers. Their skills are listed above; for the rest, install the plugin in Claude Code with `/plugin install <plugin> --marketplace jabranr/skills`.
