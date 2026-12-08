@@ -175,6 +175,7 @@ Format: `name`: when to use it. `target`
 ### Frontend, design and motion
 
 - `frontend-ui-engineering`: build or change components, layouts and app UI; accessibility; state. `https://github.com/addyosmani/agent-skills/tree/main/skills/frontend-ui-engineering`
+- `ui-sdk`: build UI with ui-sdk (React, Vue, Svelte, Solid, web components), or a component it lacks from @ui-sdk/core; only when the project has @ui-sdk/* or the user names ui-sdk. `https://github.com/vercel-labs/ui/tree/main/packages/core/skills/ui-sdk`
 - `hallmark`: build or design a new site or page that should look designed; an existing design only when the user names Hallmark. `https://github.com/nutlope/hallmark/tree/main/skills/hallmark`
 - `frontend-design` (plugin `frontend-design`): distinctive, intentional visual design for new UI or a reshaped one. `https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design/skills/frontend-design`
 - `unslop` (plugin `unslop`): turn generic, AI-looking UI into a designed interface with its own character. `https://github.com/heydamir/unslop/tree/main/skills/unslop`
