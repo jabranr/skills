@@ -19,7 +19,7 @@
     },
     "remotion": {
       "source": { "source": "github", "repo": "remotion-dev/claude-code-plugin" },
-      "description": "Remotion video creation skills — best practices, animations, audio, captions, 3D, and more for building programmatic videos with React.",
+      "description": "Create videos with React. On request, Remotion writes project files, assets and configuration, and installs or updates project dependencies.",
       "extras": []
     },
     "mattpocock-skills": {
@@ -30,7 +30,7 @@
     },
     "searchfit-seo": {
       "source": { "source": "github", "repo": "searchfit/searchfit-seo" },
-      "description": "Free AI-powered SEO toolkit — audit websites, plan content strategy, optimize pages, generate schema markup, cluster keywords, and track AI visibility. Works with any website or codebase.",
+      "description": "SEO and AI-visibility toolkit: audit sites, plan content, optimize pages, generate schema markup, and cluster keywords. Works with any website or codebase.",
       "extras": ["agents", "commands"]
     },
     "unslop": {
@@ -811,6 +811,18 @@
           "repo": "searchfit/searchfit-seo",
           "path": "skills/ai-visibility",
           "plugin": "searchfit-seo"
+        }
+      ]
+    },
+    {
+      "title": "Unsorted (move into a group and rewrite `when`)",
+      "skills": [
+        {
+          "name": "remotion-elements",
+          "when": "Find and preview reusable video components such as titles, backgrounds, charts and caption styles.",
+          "repo": "remotion-dev/claude-code-plugin",
+          "path": "skills/remotion-elements",
+          "plugin": "remotion"
         }
       ]
     }

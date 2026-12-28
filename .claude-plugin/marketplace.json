@@ -21,7 +21,7 @@
     },
     {
       "name": "remotion",
-      "description": "Remotion video creation skills — best practices, animations, audio, captions, 3D, and more for building programmatic videos with React.",
+      "description": "Create videos with React. On request, Remotion writes project files, assets and configuration, and installs or updates project dependencies.",
       "source": { "source": "github", "repo": "remotion-dev/claude-code-plugin" }
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "name": "searchfit-seo",
-      "description": "Free AI-powered SEO toolkit — audit websites, plan content strategy, optimize pages, generate schema markup, cluster keywords, and track AI visibility. Works with any website or codebase.",
+      "description": "SEO and AI-visibility toolkit: audit sites, plan content, optimize pages, generate schema markup, and cluster keywords. Works with any website or codebase.",
       "source": { "source": "github", "repo": "searchfit/searchfit-seo" }
     },
     {
